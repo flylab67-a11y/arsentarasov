@@ -1,0 +1,8 @@
+# RPC URL for Whitechain Testnet
+WHITECHAIN_RPC_URL="https://rpc.testnet.whitechain.io"
+
+# Your private key (e.g., from MetaMask). DO NOT COMMIT THIS FILE.
+PRIVATE_KEY="YOUR_WALLET_PRIVATE_KEY"
+
+# Whitechain Testnet Explorer API key (for verification)
+WHITECHAIN_API_KEY="YOUR_EXPLORER_API_KEY"
